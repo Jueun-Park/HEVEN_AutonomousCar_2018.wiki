@@ -6,6 +6,8 @@
 
 # Machine Learning (ML)
 ## 개념
+[머신 러닝 알고리즘 분류(외부 링크)](http://solarisailab.com/archives/1785)
+
 * 기존 프로그래밍
 
     input에 따른 output을 적절히 만들어내는 규칙을 사람이 직접 생성
@@ -31,7 +33,7 @@
 비슷한 종류의 데이터를 클러스터로 구분, 컴퓨터에게는 데이터와 클러스터의 개수만을 알려준다
 
 ### 3. Reinforcement Learning
-강화 학습
+강화 학습 - 어떤 환경에서 어떤 행동을 취했을 때 보상을 주어서 그 보상이 최대가 되는 방향으로 행동을 학습
 
 ![머신 러닝의 종류](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/ML(By%20JongWuk%20Lee)2.jpg)
 
