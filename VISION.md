@@ -9,7 +9,6 @@ OpenCV 입문용 블로그
 표지판 관련 2017년도 대회 규정
 -------------------------------
 
-![](https://postfiles.pstatic.net/MjAxODAxMDRfMTE1/MDAxNTE1MDczNTQ4ODY4.9fnwx199CL7Xm6obZHsBesXGzwcZGp13Bq9DLt9QsA4g.fSzcWuqLzvatZdmL5YzHZG0qy2iZQMHHcZC5PoCWG-Ig.PNG.jglee7201/1.png?type=w773)
+![Sign](https://postfiles.pstatic.net/MjAxODAxMDRfMTE1/MDAxNTE1MDczNTQ4ODY4.9fnwx199CL7Xm6obZHsBesXGzwcZGp13Bq9DLt9QsA4g.fSzcWuqLzvatZdmL5YzHZG0qy2iZQMHHcZC5PoCWG-Ig.PNG.jglee7201/1.png?type=w773)
 
-
-
+![Sign2](https://postfiles.pstatic.net/MjAxODAxMDRfMzkg/MDAxNTE1MDczNTU0Mjgx.2fwJL9Zv-BT0zmHezhNQlZXxoadIntqj0qjMTv6ttj8g.15V4d3cSBumu-sFiWhhfPmM0IeEpIGVQnVTzCP0FAuwg.PNG.jglee7201/2.png?type=w773)
