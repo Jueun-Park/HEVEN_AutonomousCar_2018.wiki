@@ -33,6 +33,9 @@
 ### 3. Reinforcement Learning
 강화 학습
 
+![머신 러닝의 종류](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/ML(By%20JongWuk%20Lee)2.jpg)
+
+[그림. 머신 러닝의 종류]
 ### *ML과 DL
 Deep Learning(DL)은 ML의 방법론 중 하나로, ML에 사용되는 인공 신경망을 하나의 Layer만 이용하는 것이 아닌 다중 Layer를 이용해 deep하게 들어가는 머신 러닝을 진행하는 것이 특징이다.
 
