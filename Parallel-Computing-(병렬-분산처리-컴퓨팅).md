@@ -3,7 +3,7 @@
 
 # 개념
 ## 구조
-## MapRecuce
+## MapReduce
 
 # 프레임워크
 ## Hadoop
