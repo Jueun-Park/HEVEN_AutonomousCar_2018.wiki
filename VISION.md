@@ -9,5 +9,5 @@ OpenCV 입문용 블로그
 표지판 관련 2017년도 대회 규정
 -------------------------------
 
-![](C:\Users\jglee\Documents\카카오톡 받은 파일\1.png)
+![](https://blog.naver.com/jogilsang/221159552697)
 
