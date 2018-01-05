@@ -1,3 +1,20 @@
+과정
+===========
+
+Canny Edge Detection 결과 
+-------------------------
+![Line Detection](https://blogfiles.pstatic.net/MjAxODAxMDVfODkg/MDAxNTE1MTMwMzYzODA3.EkNPGvpqE0629p9cxzBfCR4rGGLNMDiuWTWctTyow6gg.EJPO5u3qTe2SzH8VnK19hRWhSQejMTrbBv33ioERg0Ag.PNG.jglee7201/image.png)
+
+
+
+
+
+부록
+=======================
+
+
+
+
 OpenCV 입문용 블로그
 --------------------------------
 
