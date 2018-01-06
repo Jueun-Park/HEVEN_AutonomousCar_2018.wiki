@@ -72,8 +72,6 @@ Cam 실시간 영상으로 Edge 따기
 
 ![](https://blogfiles.pstatic.net/MjAxODAxMDZfNDMg/MDAxNTE1MjQyNjY3NTkz.ZZtZsqLnF7WXgE3Nddmuo9gyN6Vrj59Yj4MxbJJYjh8g.2nTDl4PrBeFsdVpm2Pny7e5eOj2RjLi2StQwm7htZ9Ug.PNG.jglee7201/image.png)
 
-import numpy as np
-import cv2
 
 def VideoEdge():
     try:
