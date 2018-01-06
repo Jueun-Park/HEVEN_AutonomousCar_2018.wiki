@@ -8,7 +8,10 @@ Canny Edge Detection 결과
 2개의 캠을 동시에 켜서 동시에 저장 가능
 ------------------------------------
 ![2Cams](https://blogfiles.pstatic.net/MjAxODAxMDZfMTUg/MDAxNTE1MjMxNjI4MDg5.YyIdnj1M5E4F7jtPN05qDPmSYEqJZDAGdTUga8hBWV0g.zRfnR0Jdlixo1RrSx__cAEagT1BD3eVS3tJpjPYWH2Ig.PNG.jglee7201/image.png)
-`import numpy as np
+
+
+`
+import numpy as np
 import cv2
 
 
