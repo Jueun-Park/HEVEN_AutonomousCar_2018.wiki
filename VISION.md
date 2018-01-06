@@ -66,6 +66,7 @@ Canny Edge Detection 결과
     WriteVideo()
 
 
+*******************************
 
 
 부록
