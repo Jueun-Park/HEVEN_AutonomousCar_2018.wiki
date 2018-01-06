@@ -72,6 +72,50 @@ Cam 실시간 영상으로 Edge 따기
 
 ![](https://blogfiles.pstatic.net/MjAxODAxMDZfNDMg/MDAxNTE1MjQyNjY3NTkz.ZZtZsqLnF7WXgE3Nddmuo9gyN6Vrj59Yj4MxbJJYjh8g.2nTDl4PrBeFsdVpm2Pny7e5eOj2RjLi2StQwm7htZ9Ug.PNG.jglee7201/image.png)
 
+import numpy as np
+import cv2
+
+def VideoEdge():
+    try:
+        print('카메라를 구동합니다.')
+        cap = cv2.VideoCapture(0)
+    except:
+        print('카메라 구동 실패')
+        return
+
+    cap.set(3, 1280)
+    cap.set(4, 720)
+
+    while True:
+        ret, frame = cap.read()
+
+        if not ret:
+            print('비디오 읽기 오류')
+            break
+
+        gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+        cv2.imshow('VIDEO', gray)
+        
+        edge = cv2.Canny(frame, 150, 250)
+        cv2.imshow('Canny Edge', edge)
+
+        k = cv2.waitKey(1) & 0xFF
+        if k == 27:
+            break
+
+    cap.release()
+    cv2.destroyAllWindows()
+
+
+
+
+
+
+VideoEdge()
+
+
+
+
 부록
 =======================
 
