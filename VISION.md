@@ -10,7 +10,6 @@ Canny Edge Detection 결과
 ![2Cams](https://blogfiles.pstatic.net/MjAxODAxMDZfMTUg/MDAxNTE1MjMxNjI4MDg5.YyIdnj1M5E4F7jtPN05qDPmSYEqJZDAGdTUga8hBWV0g.zRfnR0Jdlixo1RrSx__cAEagT1BD3eVS3tJpjPYWH2Ig.PNG.jglee7201/image.png)
 
 
-`
 
 
     def WriteVideo():
@@ -66,7 +65,7 @@ Canny Edge Detection 결과
 
     WriteVideo()
 
-`
+
 
 
 부록
