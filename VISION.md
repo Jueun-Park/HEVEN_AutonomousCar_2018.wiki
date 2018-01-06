@@ -13,8 +13,7 @@ Canny Edge Detection 결과
 `
 import numpy as np
 import cv2
-`
-`
+
     def WriteVideo():
         try:
             print('카메라를 구동합니다.')
