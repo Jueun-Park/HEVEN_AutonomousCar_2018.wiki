@@ -5,7 +5,9 @@ Canny Edge Detection 결과
 -------------------------
 ![Line Detection](https://blogfiles.pstatic.net/MjAxODAxMDVfODkg/MDAxNTE1MTMwMzYzODA3.EkNPGvpqE0629p9cxzBfCR4rGGLNMDiuWTWctTyow6gg.EJPO5u3qTe2SzH8VnK19hRWhSQejMTrbBv33ioERg0Ag.PNG.jglee7201/image.png)
 
-
+2개의 캠을 동시에 켜서 동시에 저장 가능
+------------------------------------
+![2Cams](https://blogfiles.pstatic.net/MjAxODAxMDZfMTUg/MDAxNTE1MjMxNjI4MDg5.YyIdnj1M5E4F7jtPN05qDPmSYEqJZDAGdTUga8hBWV0g.zRfnR0Jdlixo1RrSx__cAEagT1BD3eVS3tJpjPYWH2Ig.PNG.jglee7201/image.png)
 
 
 
