@@ -11,8 +11,8 @@ Canny Edge Detection 결과
 
 
 `
-    import numpy as np
-    import cv2
+         import numpy as np
+         import cv2
 
 
     def WriteVideo():
