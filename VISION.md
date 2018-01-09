@@ -105,7 +105,10 @@ Cam 실시간 영상으로 Edge 따기
     cv2.destroyAllWindows()
 
 
+**************************************
 
+Video 에서 Canny Edge 와 HoughLine을 적용한 사진
+![Video+Hough](https://blogfiles.pstatic.net/MjAxODAxMDlfMTg4/MDAxNTE1NTAyODczMDY1.ODkdcHgYgg4fRGoi4NWPp6ywU4Khnvx5XU6TAtu77LQg.yx-1zRPmoN-W3jxLKhlPWC6LLnc8yT0QiMZsjSmYEPcg.PNG.jglee7201/image.png)
 
 
 
@@ -113,7 +116,60 @@ Cam 실시간 영상으로 Edge 따기
 
 부록
 =======================
+def Cam_Hough():
+    try:
+        print('카메라를 구동합니다.')
+        cap = cv2.VideoCapture(Input Video)
+    except:
+        print('카메라 구동 실패')
+        return
 
+    cap.set(3, 1280)
+    cap.set(4, 720)
+
+    while True:
+        ret, frame = cap.read()
+
+        Cut_frame = frame[450:720, 0:1200]
+
+        if not ret:
+            print('비디오 읽기 오류')
+            break
+
+        gray = cv2.cvtColor(Cut_frame, cv2.COLOR_BGR2GRAY)
+        cv2.imshow('VIDEO', gray)
+
+        edge = cv2.Canny(Cut_frame, 200, 250)
+        cv2.imshow('Canny Edge', edge)
+
+        try:
+            lines = cv2.HoughLines(edge, 1, np.pi / 180, 200)
+            for line in lines:
+                rho, theta = line[0]
+                a = np.cos(theta)
+                b = np.sin(theta)
+                x0 = a * rho
+                y0 = b * rho
+                x1 = int(x0 + 1000 * (-b))
+                y1 = int(y0 + 1000 * (a))
+                x2 = int(x0 - 1000 * (-b))
+                y2 = int(y0 - 1000 * (a))
+
+                cv2.line(Cut_frame, (x1, y1), (x2, y2), (0, 0, 255), 2)
+
+            cv2.imshow('houghlines3.jpg', Cut_frame)
+
+        except:
+            cv2.imshow('houghlines3.jpg', Cut_frame)
+
+        k = cv2.waitKey(1) & 0xFF
+        if k == 27:
+            break
+
+    cap.release()
+    cv2.destroyAllWindows()
+
+Cam_Hough()
 
 
 
