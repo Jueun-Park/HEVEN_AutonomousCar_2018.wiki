@@ -107,7 +107,8 @@ Cam 실시간 영상으로 Edge 따기
 
 **************************************
 
-Video 에서 Canny Edge 와 HoughLine을 적용한 사진
+Video 에서 ROI 설정(영상에서 밑부분만 잘라 연산)
+Canny Edge 와 HoughLine을 적용한 사진
 ![Video+Hough](https://blogfiles.pstatic.net/MjAxODAxMDlfMTg4/MDAxNTE1NTAyODczMDY1.ODkdcHgYgg4fRGoi4NWPp6ywU4Khnvx5XU6TAtu77LQg.yx-1zRPmoN-W3jxLKhlPWC6LLnc8yT0QiMZsjSmYEPcg.PNG.jglee7201/image.png)
 
 
