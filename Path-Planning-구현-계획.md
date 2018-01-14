@@ -14,6 +14,5 @@
 * 경로를 미리 예측하지 않고, 처한 상황에 즉각적으로 반응한다. 이렇게 하는 데에는 두 가지의 이유가 있다.
 
   * Vision과 Lidar는 전방을 내다볼 수 없을 때가 있다. 이를테면 
-
-    ![[그림 2] Vision이 바라보는 전방의 커브길](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/curve.png) ![[그림 3] Lidar의 사각지대](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/lidar_blind.png)
+  ![[그림 2] Vision이 바라보는 전방의 커브길](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/curve.png) ![[그림 3] Lidar의 사각지대](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/lidar_blind.png)
 
