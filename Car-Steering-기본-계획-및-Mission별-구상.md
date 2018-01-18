@@ -24,9 +24,9 @@
 
 # Stanley-method
 
-Stanley-method는 2005년 DARPA(Defense Advanced Research Projects Agency) Grand Challenge에서
+Stanley-method는 2005년 DARPA(Defense Advanced Research Projects Agency) Grand Challenge
 
-Stanford 대학교의 자율주행차량 Stanley에 적용된 경로추종 알고리즘이다.
+에서 Stanford 대학교의 자율주행차량 Stanley에 적용된 경로추종 알고리즘이다.
 
 알고리즘의 기본 원리는 아래와 같다.
 
