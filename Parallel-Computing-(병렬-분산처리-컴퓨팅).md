@@ -1,7 +1,67 @@
 # 우리가 쓸 기술
-* 프레임워크: 미정
+* 프레임워크: `CUDA-9.1`
+
+# 목적
+GPU를 활용하여 기존보다 빠른 연산을 하고자 한다. 다량의 연산이 필요한 곳에 GPU 연산을 하여 보다 빠른 결과물을 도출하고, 여러 프로그램들을 병렬로 구동하여 경제적으로 자원을 활용하고 각각의 프로그램들의 응답성을 높인다.
+
+# PyCuda
+## Multi Processing과 연산 속도 비교
+### 400개의 난수들을 2배 증가시키는 단순 연산
+#### CUDA
+```
+import pycuda.autoinit
+import pycuda.driver as cuda
+import numpy
+import easycuda as ezcuda
+import time
+
+from pycuda.compiler import SourceModule
+
+doublify = """
+  __global__ void doublify(float *a)
+  {
+    int idx = threadIdx.x + threadIdx.y*4;
+    a[idx] *= 2;
+  }
+"""
+a = numpy.random.randn(400).astype(numpy.float32)
+a_gpu = cuda.mem_alloc(a.nbytes)
+cuda.memcpy_htod(a_gpu, a)
+fin_doublify = numpy.empty_like(a)
+func1 = ezcuda.getFunction("doublify", doublify)
+start = time.time()
+func1(a_gpu, block=(40, 20, 1))
+end = time.time()
+cuda.memcpy_dtoh(fin_doublify, a_gpu)
+print(fin_doublify)
+print(end-start)
+```
+#### Multi Processing
+```
+from multiprocessing import Pool
+import numpy
+import time
+
+def doublify(a): 
+    a *= 2
+    return a
+
+if __name__=='__main__':
+    a = numpy.random.randn(400).astype(numpy.float32)
+    start = time.time()
+    with Pool(10) as p:
+        print(p.map(doublify, a))
+    end = time.time()
+    print(end-start)
+```
+CUDA 연산의 경우 `0.0010979175567626953`의 시간이 걸린 반면, Multi Processing 연산의 경우 `0.32848310470581055`의 시간이 걸렸다. CUDA 연산을 했을 때, Multi Processing 연산보다 대략 200배 이상의 속도 증가를 경험했다.
+
+# 계획
+* CUDA는 GPU 프로세스 블럭의 사이즈를 정해줄 수 있다. 따라서 각각의 연산이나 프로그램에 할당해 줄 최적의 블럭 사이즈를 결정하는 것이 필요하다.
+* CUDA와 Multi Processing을 적절히 섞을 방안을 고려해야 한다.
 
 # Multi Processing
+아래는 Multi Processing의 기본이다. Multi Processing의 방법은 Pool, Process, Queue가 있다. 연산 방법에 따라 적절한 기술을 접목해야 한다.
 ## Pool
 ```
 from multiprocessing import Pool 
