@@ -6,6 +6,10 @@
 ## 참고 링크
 [텐서플로우 원하는 이미지 학습을 위한 데이터셋 만들기](http://gusrb.tistory.com/12)
 
+[텐서플로우 기반 딥러닝 훈련 모델 파일 저장, 로딩 및 재활용](http://daddynkidsmakers.blogspot.kr/2017/06/blog-post_27.html)
+
+[tensorflow - mnist 학습 결과 저장하고, 로딩해서 예측하기](http://blog.naver.com/PostView.nhn?blogId=sogangori&logNo=220698440350)
+
 # Machine Learning (ML)
 ## 개념
 [머신 러닝 알고리즘 분류(외부 링크)](http://solarisailab.com/archives/1785)
