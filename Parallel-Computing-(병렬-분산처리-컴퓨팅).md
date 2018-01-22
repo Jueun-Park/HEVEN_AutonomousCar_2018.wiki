@@ -114,6 +114,7 @@ def f ( q ) :
         p . join ()
 ```
 ###2. 파이프(pipe)
+```
 from multi processing import Process , Pipe 
 def f ( conn ) : 
     conn . send ( 42 , None , 'hello' ) 
@@ -126,6 +127,7 @@ if __name__ == '__main__' :
     p . join ()
 ```
 ##프로세스간 동기화
+```
 from multi processing import Process , Lock 
 def f ( l , i ) : 
     l . acquire () 
@@ -141,6 +143,7 @@ if __name__ == '__main__' :
 ##프로세스간 상태공유(데이터)
 
 ###1. 공유메모리
+```
 from multi processing import Process , Value , Array 
 def f ( n , a ) : 
     n . value = 3.1415927
@@ -158,8 +161,9 @@ if __name__ == '__main__' :
 ###출력값
 3.1415927
 [0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
-
+```
 ###2.서버프로세스
+```
 from multi processing import Process , Manager 
 def f ( d , l ) : 
     d [ 1 ] = '1' 
@@ -180,8 +184,8 @@ if __name__ == '__main__' :
 { 0.25 : None , 1 : '1' , '2' : 2 } 
 [ 9 , 8 , 7 , 6 , 5 , 4 , 3 , 2 , 1 , 0 ]
 ```
-
 ##그 외
+```
 run() : 프로세스가 수행할 작업을 나타내기
 start() : 프로세스의 처리시작
 (2회이상 호출불가, 각 프로세스의 run()불러오기)
