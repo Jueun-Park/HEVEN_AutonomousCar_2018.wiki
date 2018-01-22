@@ -99,8 +99,104 @@ if __name__ == '__main__':
 	p = Process(target=f, args=('bob',))
 	p.start() 
 	p.join()
-
 ```
+##프로세스간 데이터공유방법(메모리공유)
+###1.큐(Queue)
+````
+from multi processing import Process , Queue 
+def f ( q ) : 
+    q . put ( 42 , None , 'hello' ]) 
+    if __name__ == '__main__' : 
+        q = Queue () 
+        p = Process ( target = f , args = ( q ,)) 
+        p . start () 
+        print ( q . get ()) # prints "[42 None, ' hello '] " 
+        p . join ()
+```
+###2. 파이프(pipe)
+from multi processing import Process , Pipe 
+def f ( conn ) : 
+    conn . send ( 42 , None , 'hello' ) 
+    conn . close ()
+if __name__ == '__main__' : 
+    parent_conn , child_conn = Pipe () 
+    p = Process ( target = f , args = ( child_conn ,)) 
+    p . start () 
+    print ( parent_conn . recv ()) # prints "[42 None 'hello'] " 
+    p . join ()
+```
+##프로세스간 동기화
+from multi processing import Process , Lock 
+def f ( l , i ) : 
+    l . acquire () 
+    try : 
+        print ( 'hello world' , i ) 
+    finally : 
+        l . release () 
+if __name__ == '__main__' : 
+    lock = Lock () 
+    for num in range ( 10 ) : 
+        Process ( target = f , args = ( lock , num )) . start ()
+```
+##프로세스간 상태공유(데이터)
+
+###1. 공유메모리
+from multi processing import Process , Value , Array 
+def f ( n , a ) : 
+    n . value = 3.1415927
+    for i in range ( len ( a )) : 
+        a [ i ] = - a [ i ] 
+if __name__ == '__main__' : 
+    num = Value ( 'd' , 0.0 ) 
+    arr = Array ( 'i' , range ( 10 )) 
+    p = Process ( target = f , args = ( num , arr )) 
+    p . start () 
+    p . join () 
+    print ( num . value ) 
+    print ( arr [:])
+
+###출력값
+3.1415927
+[0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
+
+###2.서버프로세스
+from multi processing import Process , Manager 
+def f ( d , l ) : 
+    d [ 1 ] = '1' 
+    d [ '2' ] = 2 
+    d [ 0.25 ] = None 
+    l . reverse () 
+if __name__ == '__main__' : 
+    with Manager () as manager : 
+        d = manager . dict () 
+        l = manager . list ( range ( 10 )) 
+        p = Process ( target = f , args = ( d , l )) 
+        p . start () 
+        p . join () 
+        print ( d ) 
+        print ( l )
+
+###출력값
+{ 0.25 : None , 1 : '1' , '2' : 2 } 
+[ 9 , 8 , 7 , 6 , 5 , 4 , 3 , 2 , 1 , 0 ]
+```
+
+##그 외
+run() : 프로세스가 수행할 작업을 나타내기
+start() : 프로세스의 처리시작
+(2회이상 호출불가, 각 프로세스의 run()불러오기)
+
+Join() : 프로세스가 완료될때까지 block 해주는 역할, 괄호에는 timeout 이 들어가 몇 초 이상 차단
+Is_alive() : 프로세스가 실행중인지 확인
+Daemon : 데몬프로세스
+Pid : 프로세스 id값 반환
+Exitcode : 자식프로세스의 종료코드
+(완료시 음수반환, 진행중일경우 None)
+Authkey : 프로세스 인증키
+
+
+
+
 오류를 피하기 위해 `if __name__ == '__main__':`를 사용하여 프로그램의 '진입점'을 보호해야 합니다.
 # 개념
 ## 구조
