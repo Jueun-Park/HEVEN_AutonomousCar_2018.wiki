@@ -54,6 +54,7 @@ if __name__=='__main__':
     end = time.time()
     print(end-start)
 ```
+오류를 피하기 위해 `if __name__ == '__main__':`를 사용하여 프로그램의 '진입점'을 보호해야 합니다.
 CUDA 연산의 경우 `0.0010979175567626953`의 시간이 걸린 반면, Multi Processing 연산의 경우 `0.32848310470581055`의 시간이 걸렸다. CUDA 연산을 했을 때, Multi Processing 연산보다 대략 200배 이상의 속도 증가를 경험했다.
 
 # 계획
