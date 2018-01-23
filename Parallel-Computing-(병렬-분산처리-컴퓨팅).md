@@ -100,7 +100,7 @@ if __name__ == '__main__':
 	p.start() 
 	p.join()
 ```
-##프로세스간 데이터공유방법(메모리공유) 1.큐(Queue)
+###프로세스간 데이터공유방법(메모리공유) 1.큐(Queue)
 ````
 from multi processing import Process , Queue 
 def f ( q ) : 
@@ -112,7 +112,7 @@ def f ( q ) :
         print ( q . get ()) # prints "[42 None, ' hello '] " 
         p . join ()
 ```
-##2. 파이프(pipe)
+###2. 파이프(pipe)
 ```
 from multi processing import Process , Pipe 
 def f ( conn ) : 
