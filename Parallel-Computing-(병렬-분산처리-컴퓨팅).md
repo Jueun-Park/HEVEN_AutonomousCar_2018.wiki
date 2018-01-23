@@ -101,7 +101,7 @@ if __name__ == '__main__':
 	p.start() 
 	p.join()
 ```
-###프로세스간 데이터공유방법(메모리공유) 1.큐(Queue)
+### 프로세스간 데이터공유방법(메모리공유) 1.큐(Queue)
 ```
 from multi processing import Process , Queue 
 def f ( q ) : 
@@ -113,7 +113,7 @@ def f ( q ) :
         print ( q . get ()) # prints "[42 None, ' hello '] " 
         p . join ()
 ```
-###2. 파이프(pipe)
+### 2. 파이프(pipe)
 ```
 from multi processing import Process , Pipe 
 def f ( conn ) : 
@@ -126,7 +126,7 @@ if __name__ == '__main__' :
     print ( parent_conn . recv ()) # prints "[42 None 'hello'] " 
     p . join ()
 ```
-##프로세스간 동기화
+## 프로세스간 동기화
 ```
 from multi processing import Process , Lock 
 def f ( l , i ) : 
@@ -140,9 +140,9 @@ if __name__ == '__main__' :
     for num in range ( 10 ) : 
         Process ( target = f , args = ( lock , num )) . start ()
 ```
-##프로세스간 상태공유(데이터)
+## 프로세스간 상태공유(데이터)
 
-###1. 공유메모리
+### 1. 공유메모리
 ```
 from multi processing import Process , Value , Array 
 def f ( n , a ) : 
@@ -163,7 +163,7 @@ if __name__ == '__main__' :
 3.1415927
 [0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
 ```
-###2.서버프로세스
+### 2.서버프로세스
 ```
 from multi processing import Process , Manager 
 def f ( d , l ) : 
@@ -186,7 +186,7 @@ if __name__ == '__main__' :
 { 0.25 : None , 1 : '1' , '2' : 2 } 
 [ 9 , 8 , 7 , 6 , 5 , 4 , 3 , 2 , 1 , 0 ]
 ```
-##그 외
+## 그 외
 ```
 run() : 프로세스가 수행할 작업을 나타내기
 start() : 프로세스의 처리시작
