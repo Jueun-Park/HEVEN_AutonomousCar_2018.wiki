@@ -101,7 +101,7 @@ if __name__ == '__main__':
 	p.join()
 ```
 ###프로세스간 데이터공유방법(메모리공유) 1.큐(Queue)
-````
+```
 from multi processing import Process , Queue 
 def f ( q ) : 
     q . put ( 42 , None , 'hello' ]) 
