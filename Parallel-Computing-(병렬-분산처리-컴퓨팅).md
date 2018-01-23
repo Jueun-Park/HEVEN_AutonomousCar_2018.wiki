@@ -101,7 +101,8 @@ if __name__ == '__main__':
 	p.start() 
 	p.join()
 ```
-### 프로세스간 데이터공유방법(메모리공유) 1.큐(Queue)
+## 프로세스간 데이터공유방법(메모리공유)
+### 1.큐(Queue)
 ```
 from multi processing import Process , Queue 
 def f ( q ) : 
@@ -204,10 +205,4 @@ Authkey : 프로세스 인증키
 
 
 오류를 피하기 위해 `if __name__ == '__main__':`를 사용하여 프로그램의 '진입점'을 보호해야 합니다.
-# 개념
-## 구조
-## MapReduce
-
-# 프레임워크
-## Hadoop
-## Spark
+```
