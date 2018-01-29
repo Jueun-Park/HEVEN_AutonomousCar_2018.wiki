@@ -61,8 +61,12 @@ CUDA 연산의 경우 `0.0010979175567626953`의 시간이 걸린 반면, Multi 
 * CUDA는 GPU 프로세스 블럭의 사이즈를 정해줄 수 있다. 따라서 각각의 연산이나 프로그램에 할당해 줄 최적의 블럭 사이즈를 결정하는 것이 필요하다.
 * CUDA와 Multi Processing을 적절히 섞을 방안을 고려해야 한다.
 
+
 # Multi Processing
 아래는 Multi Processing의 기본이다. Multi Processing의 방법은 Pool, Process, Queue가 있다. 연산 방법에 따라 적절한 기술을 접목해야 한다.
+*pool, process중 뭘써야 할지 결정
+*가능하다면 각 함수별로도 멀티프로세싱(pool)을 이용하여 연산
+
 ## Pool
 ```
 from multiprocessing import Pool 
