@@ -6,12 +6,16 @@ OpenCV 공부하며 가장 도움을 많이 받은 곳
 
 ***
 
-Done
+각 함수에 대한 설명.
 =================================
 ## __Sub Functions__
-#### Set_Gray: 전에 있던거 걍 씀.
-#### Set_Red: 전에 있던거 걍 씀.
-#### Gaussian Blur: Blur 처리를 해주는 건데 Opening 이나 다른 Blur 들보다 잘되서 씀
+
+#### Gaussian Blur
+##### Input: Rotated img
+##### Output: Blurred img
+######--> 가우시안 블러 처리를 해주는 함수(Opening, Closing 등의 Morpholological Transform 들을 쓰는 것 보다 훨씬 효과적일듯)
+
+
 
 #### __Rotate__: 캠을 Rotate 시켜줌.
  
