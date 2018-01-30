@@ -38,7 +38,7 @@ OpenCV 공부하며 가장 도움을 많이 받은 곳
 * poly_RANSAC 
   * Input: edge_ly, edge_ry, edge_lx, edge_ly, y_min, y_max
   * Output: RANSAC 한 Line
-    * RANSAC을 통해 대표 Lane 을 추출.
+    * -->RANSAC을 통해 대표 Lane 을 추출.
 
 
 
