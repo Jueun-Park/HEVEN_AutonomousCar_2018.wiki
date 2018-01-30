@@ -10,10 +10,10 @@ OpenCV 공부하며 가장 도움을 많이 받은 곳
 =================================
 ## __Sub Functions__
 
-#### Gaussian Blur
-##### Input: Rotated img
-##### Output: Blurred img
-######--> 가우시안 블러 처리를 해주는 함수(Opening, Closing 등의 Morpholological Transform 들을 쓰는 것 보다 훨씬 효과적일듯)
+* Gaussian Blur
+* Input: Rotated img
+* Output: Blurred img
+* --> 가우시안 블러 처리를 해주는 함수(Opening, Closing 등의 Morpholological Transform 들을 쓰는 것 보다 훨씬 효과적일듯)
 
 
 
