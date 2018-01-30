@@ -25,7 +25,7 @@ OpenCV 공부하며 가장 도움을 많이 받은 곳
   * Output: Rotated img
     * -->행렬 변환을 통해 Rotate 시켜줌.
 
-*Lane_ROI
+* Lane_ROI
   * Input: 
   * Output:
     * -->차선의 Region of Interest 를 설정. PathPlanning 의 요구에 따라 길어질 수도 있음. 처음에는 일정한 부분을 보다가 첫 Frame 을 넘어가면 이전 차선 정보를 이용해 ROI 설정.
