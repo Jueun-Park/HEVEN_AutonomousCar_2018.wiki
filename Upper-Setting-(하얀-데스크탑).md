@@ -1,7 +1,10 @@
 # 윈도우 세팅
 ## 설치 소프트웨어 이름 및 버전
 * Window 10
-* python 3.6.4 (설치 경로: ```C:/python36```)
+* Python 3.6.4 (설치 경로: ```C:/python36```)
+* git 2.16.1
+* Sublime Text (간단한 .py 파일 읽기 및 수정용)
+* PyCharm Professional (heven 프로젝트 관리용)
 
 # 우분투 세팅
 ## 설치 소프트웨어 이름 및 버전
@@ -10,7 +13,8 @@
 * python3.6 (heven 프로젝트 빌드용)
 
 (추가 요망)
-
+## 참고 링크
+[How to install Tensorflow GPU with CUDA Toolkit 9.1 and cuDNN 7.0.5 for Python 3 on Ubuntu 16.04-64bit](http://www.python36.com/install-tensorflow141-gpu/)
 ## 설치 시 유의 사항
 ### Nvidia 그래픽 카드 드라이버와 lightdm 충돌 문제
 1. 원인: nvidia 홈페이지에서 받는 ```.run``` 파일이 충돌 문제가 있는 듯 하다.
