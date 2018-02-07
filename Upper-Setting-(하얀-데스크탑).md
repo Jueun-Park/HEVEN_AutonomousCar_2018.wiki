@@ -5,6 +5,14 @@
 * git 2.16.1
 * Sublime Text (간단한 .py 파일 읽기 및 수정용)
 * PyCharm Professional (heven 프로젝트 관리용)
+* CUDA Toolkit 9.1
+* cuDNN 7.0
+* Tensorflow-gpu
+
+## 참고 링크
+[CUDA Toolkit 9.1 Download](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exenetwork)
+
+[Installing cuDNN on Windows](http://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html#install-windows)
 
 # 우분투 세팅
 ## 설치 소프트웨어 이름 및 버전
