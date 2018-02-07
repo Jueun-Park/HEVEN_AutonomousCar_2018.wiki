@@ -5,7 +5,7 @@
 * git 2.16.1
 * Sublime Text (간단한 .py 파일 읽기 및 수정용)
 * PyCharm Professional (heven 프로젝트 관리용)
-* CUDA Toolkit 9.1
+* CUDA Toolkit 9.0 (9.1 버전 받으면 tensorflow-gpu 호환 문제 발생)
 * cuDNN 7.0
 * Tensorflow-gpu
 
