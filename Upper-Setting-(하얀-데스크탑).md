@@ -1,5 +1,6 @@
-# 윈도우 세팅
+# 윈도우 세팅(우분투 듀얼부팅)
 ## 설치 소프트웨어 이름 및 버전
+* 우분투와 멀티부팅으로 컴퓨터 부팅시 선택하도록 되어있습니다.(이로인해 부팅속도가 조금 느립니다.)
 * Window 10
 * Python 3.6.4 (설치 경로: ```C:/python36```)
 * git 2.16.1
@@ -14,7 +15,7 @@
 
 [Installing cuDNN on Windows](http://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html#install-windows)
 
-# 우분투 세팅
+# 우분투 세팅(윈도우 듀얼부팅)
 ## 설치 소프트웨어 이름 및 버전
 * Ubuntu 16.?
 * CUDA 9.?
