@@ -88,6 +88,9 @@ import threading  # for a test, main 코드에서는 멀티 프로세싱 사용�
 1. thread 생성
 2. thread 실행
 #### 사용법
+1. Upper의 USB와 플랫폼의 RS232를 연결한다.
+2. 리모컨을 켠 뒤, 플랫폼을 켜서 Manual 모드로 진입한다.
+3. 아래 코드를 실행시키고 리모컨의 스위치를 작동하여 Auto 모드로 진입한다.
 ```
 if __name__ == '__main__':
     port = 'COM4'
@@ -98,3 +101,4 @@ if __name__ == '__main__':
     while True:
         platform.test_communication_main()
 ```
+4. 플랫폼이 Auto 모드에 잘 진입하면 성공. Auto_Fail이 될 경우 1분 이상 Auto_Fail을 유지하지 않도록 한다. 브레이크 과열 위험.
