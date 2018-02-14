@@ -25,12 +25,12 @@
 
 (추가 요망)
 ## 참고 링크
+[Ubuntu 16 Nvidia 그래픽카드 드라이버 설치](gusrb.tistory.com/10)
+
 [How to install Tensorflow GPU with CUDA Toolkit 9.1 and cuDNN 7.0.5 for Python 3 on Ubuntu 16.04-64bit](http://www.python36.com/install-tensorflow141-gpu/)
 ## 설치 시 유의 사항
 ### Nvidia 그래픽 카드 드라이버와 lightdm 충돌 문제
 1. 원인: nvidia 홈페이지에서 받는 ```.run``` 파일이 충돌 문제가 있는 듯 하다.
 2. 증상: 우분투 무한 로그인
 #### 해결 방안
-그래픽 카드 드라이버 repository ppa (?) 로 설치
-
-```(설치 성공하면 성공한 코드 작성 요망)```
+All Settings - Software & Updates - Additinal Drivers - Using NVIDIA... 선택 후 Apply Changes, 다 설치 되면 재부팅
