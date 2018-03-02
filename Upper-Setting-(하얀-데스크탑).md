@@ -15,6 +15,8 @@
 
 [Installing cuDNN on Windows](http://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html#install-windows)
 
+[pycuda 설치 방법](http://dogfoottech.tistory.com/172)
+
 # 우분투 세팅(윈도우 듀얼부팅)
 * 계정 로그인: 자율차0518
 * root: 0518
