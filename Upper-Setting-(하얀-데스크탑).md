@@ -29,7 +29,7 @@
 
 [How to install Tensorflow GPU with CUDA Toolkit 9.1 and cuDNN 7.0.5 for Python 3 on Ubuntu 16.04-64bit](http://www.python36.com/install-tensorflow141-gpu/)
 
-[pycuda 설치 방법](http://dogfoottech.tistory.com/172)
+[pycuda 설치 방법(Edited by 홍빈)](http://dogfoottech.tistory.com/172)
 
 ## 설치 시 유의 사항
 ### Nvidia 그래픽 카드 드라이버와 lightdm 충돌 문제
