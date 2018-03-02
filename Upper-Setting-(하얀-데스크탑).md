@@ -38,4 +38,4 @@
 #### 해결 방안
 All Settings - Software & Updates - Additinal Drivers - Using NVIDIA... 선택 후 Apply Changes, 다 설치 되면 재부팅
 
-### pip로 pycuda 설치 중, 어떤 에러 코드에서 'pip로 numpy 설치하기' 가 해결 방안으로 작용했으나 에러 코드는 기억이 나지 않음
+pip로 pycuda 설치 중, 어떤 에러 코드에서 'pip로 numpy 설치하기' 가 해결 방안으로 작용했으나 에러 코드는 기억이 나지 않음
