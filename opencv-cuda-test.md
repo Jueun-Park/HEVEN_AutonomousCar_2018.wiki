@@ -1,3 +1,6 @@
+# 참고할 링크
+[Build/Compile OpenCV 3.4 in Windows with CUDA 9.1 and Intel MKL + TBB](https://jamesbowley.co.uk/build-compile-opencv-3-4-in-windows-with-cuda-9-0-and-intel-mkl-tbb/)
+
 # opencv UMat
 ```image_umat = cv2.UMat(image)```
 
