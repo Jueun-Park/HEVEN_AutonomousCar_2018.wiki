@@ -2,10 +2,10 @@ Welcome to the HEVEN_AutonomousCar_2018 wiki!
 # 자율주행 프로그램 구조
 |Category|Role|Program Name|
 |:--------|:--------|:--------|
-|Perception|LiDAR Mapper|```lidar.py```|
+|**Perception**|LiDAR Mapper|```lidar.py```|
 |"|Lane Detector|```lane_cam.py```|
 |"|Sign Detector|```shape_detect.py```<br>```sign_cam.py```|
-|Planning|Motion & Prticular Condition Planner|```parabola.py```<br>```motion_planner.py```|
-|Control|Speed/Steering Control|```car_control.py```|
-|Communication|Communication with Platform|```serial_packet.py```<br>```communication.py```|
-|Process|Main Process Management|```main.py```|
+|**Planning**|Motion & Prticular Condition Planner|```parabola.py```<br>```motion_planner.py```|
+|**Control**|Speed/Steering Control|```car_control.py```|
+|**Communication**|Communication with Platform|```serial_packet.py```<br>```communication.py```|
+|**Process**|Main Process Management|```main.py```|
