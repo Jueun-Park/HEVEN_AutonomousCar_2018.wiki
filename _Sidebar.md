@@ -1,5 +1,8 @@
+### 프로세서 세팅
+[Upper Setting (하얀 데스크탑)](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/Upper-Setting-(%ED%95%98%EC%96%80-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%83%91))
 ### 실험 기록
 [opencv cuda test](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/opencv-cuda-test)
+
 
 ***
 
@@ -16,7 +19,7 @@ LiDAR
 
 Vision
 
-[차선 Vision](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/VISION)
+[VISION Lane Detection](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/VISION---Lane-Detection)
 
 [표지판 Deep Learning](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/Deep-Learning)
 
