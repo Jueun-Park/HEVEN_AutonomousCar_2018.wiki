@@ -7,11 +7,11 @@
 
 ***
 
-### main program
+### Main Program
 추가 바람
 ### Operation 연산
 [Parallel Computing (병렬 분산처리 컴퓨팅)](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/Parallel-Computing-(%EB%B3%91%EB%A0%AC-%EB%B6%84%EC%82%B0%EC%B2%98%EB%A6%AC-%EC%BB%B4%ED%93%A8%ED%8C%85))
-### 플랫폼 통신
+### Communication 통신
 [communication.py](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/communication.py)
 ### Perception 인지
 LiDAR
