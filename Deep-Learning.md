@@ -14,8 +14,13 @@
 (작성자: 김성우)
 ## Dateset 구현
 현재 한국 표지판에 대한 오픈소서 데이터가 존재하고 있지 않기 때문에 데이터 셋을 직접 구현해야만 하였다. 표지판의 데이터 같은 경우에는 모양이 물체에 특징에 따라 변동되는 것이 아니라 일정하기 때문에 데이터 셋의 양을 다른 데이터에 비해 적게 두었다. Dataset을 구현한 방법은 다음과 같다. 
-1. 원본 이미지의 조도를 1에서 100까지 나누어서 100개의 이미지로 추출을 하였다. 
+1. 원본 이미지의 조도를 1에서 100까지 나누어서 100개의 이미지로 추출을 하였다.
+
+![데이터 셋으로 변환](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/1%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%85%8B%EC%9C%BC%EB%A1%9C%20%EB%B3%80%ED%99%98.jpg)
+
 2. 그 다음에는 조도가 변경된 100개의 이미지를 갖고 Keras의 ImageDataGenerator()함수를 이용하여 데이터셋 형태로 변환 시켜주었다.
+
+![조도 별 이미지 추출](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/blob/master/img_for_md/2%EC%A1%B0%EB%8F%84%20%EB%B3%84%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%B6%94%EC%B6%9C.jpg)
 
 ## 표지판 분류
 표지판 분류는 현재 Tensorflow CNN(Convolution Neural Network)의 Deep Conv Net을 이용하여서 답러닝 모델을 만들 예정이다. CNN을 만드는 절차는 한 이미지를 픽셀의 개수만큼 분할하여서 한 픽셀당 ReLU라는 수식을 이용하여서 하나의 값을 추출하게 한다. 여기서 ReLU는 확률에서 사용하는 Linear Regression 기반으로 일종의 패턴을 분석하는 것이다. 이러한 방법으로 한 세트의 이미지의 ReLU 프로세스를 거치면 한번의 convolution이 완성된다. 이러한 convolution을 유한번 반복하면 일종의 패턴이 나오고 Tensowflow는 그 인식된 패턴으로 분류하여서 자신이 input한 데이터가 무엇인지 인지할 수 있게 된다. 
