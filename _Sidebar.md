@@ -20,6 +20,8 @@ LiDAR
 
 Vision
 
+[차선 인식 데이터 마이닝](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/%EC%B0%A8%EC%84%A0-%EC%9D%B8%EC%8B%9D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A7%88%EC%9D%B4%EB%8B%9D)
+
 [VISION Lane Detection](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/VISION---Lane-Detection)
 
 [표지판 위치 추출](https://github.com/Jueun-Park/HEVEN_AutonomousCar_2018/wiki/%ED%91%9C%EC%A7%80%ED%8C%90-%EC%9C%84%EC%B9%98-%EC%B6%94%EC%B6%9C)
