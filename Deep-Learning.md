@@ -25,8 +25,7 @@
 ## 표지판 분류
 표지판 분류는 현재 Tensorflow CNN(Convolution Neural Network)의 Deep Conv Net을 이용하여서 답러닝 모델을 만들 예정이다. CNN을 만드는 절차는 한 이미지를 픽셀의 개수만큼 분할하여서 한 픽셀당 ReLU라는 수식을 이용하여서 하나의 값을 추출하게 한다. 여기서 ReLU는 확률에서 사용하는 Linear Regression 기반으로 일종의 패턴을 분석하는 것이다. 이러한 방법으로 한 세트의 이미지의 ReLU 프로세스를 거치면 한번의 convolution이 완성된다. 이러한 convolution을 유한번 반복하면 일종의 패턴이 나오고 Tensowflow는 그 인식된 패턴으로 분류하여서 자신이 input한 데이터가 무엇인지 인지할 수 있게 된다. 
 
-참고문헌:
-
+## 참고문헌
 [These notes accompany the Stanford CS class CS231n: Convolutional Neural Networks for Visual Recognition.](http://cs231n.github.io/)
 
 [Identifying Traffic Signs with Deep Learning](https://towardsdatascience.com/identifying-traffic-signs-with-deep-learning-5151eece09cb)
