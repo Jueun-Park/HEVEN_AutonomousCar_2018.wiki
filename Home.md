@@ -5,7 +5,7 @@ Welcome to the HEVEN_AutonomousCar_2018 wiki!
 |**Perception**|LiDAR Mapper|```lidar.py```|
 |"|Cam Video Stream Control|```videostream.py```|
 |"|Lane Detector|```lane_cam.py```|
-|"|Sign Detector|```shape_detect.py```<br>```sign_cam.py```|
+|"|Sign Detector|```shape_detection.py```<br>```sign_cam.py```|
 |**Planning**|Motion & Prticular Condition Planner|```parabola.py```<br>```motion_planner.py```|
 |**Control**|Car Speed/Steering Control|```car_control.py```|
 |**Communication**|Communication with Platform|```serial_packet.py```<br>```communication.py```|
