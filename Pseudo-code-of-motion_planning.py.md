@@ -1,3 +1,4 @@
+(작성자: 김홍빈)
 # [obstacle_avoidance]
 ## Pseudo code
 ```
