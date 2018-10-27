@@ -16,8 +16,6 @@
 [Installing cuDNN on Windows](http://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html#install-windows)
 
 # 우분투 세팅(윈도우 듀얼부팅)
-* 계정 로그인: 자율차0518
-* root: 0518
 ## 설치 소프트웨어 이름 및 버전
 * Ubuntu 16.?
 * CUDA 9.?
